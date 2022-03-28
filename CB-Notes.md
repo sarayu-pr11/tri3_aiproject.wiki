@@ -1,6 +1,29 @@
 {% include navigation.html %}
 
 # CB Notes
+## 5.5 and 5.6
+### 5.5
+(IP) is a work or invention that is the result of creativity to which one has rights
+Copyright protects the IP, and prevents people from using it unless permission is granted
+Plagiarism is when you present material as your own
+The legal ways to use material created by someone else is Creative Commons, open source, and open access
+Creative commons provides free licenses, they tell others how you want them to use the creations (tells people what they can do with your work)
+Open source are programs that are freely available for anyone to use
+Open access is online research that has not a lot of restrictions
+### 5.6
+PI = personally identifiable information
+Can be used to steal someone's identity, bank funds, or to impersonate someone someone in order to gain access to an organization
+Search engines maintain a history of what you search
+PII can be used to enhance a user's online experience
+Can be used to enhance a user's online experience, but it can also be exploited (harmful impact)
+Google knows your email and your IP address
+The federal government knows where/learns where and when you are traveling
+To create a strong passwords: (10+ characters, must contain a symbol, must contain number and lowercase and uppercase letters)
+Multi-Factor Authentication: What you know, what you have, what you are
+Two types of encryption: Symmetric and Asymmetric encryption:
+Symmetric encyrption is when one key is used to both encrypt and decrypt data
+Asymettric Encryption is a Public Key Encryption: it uses two keys (a public key for encypting, and a private key for decrypting)
+The benefit here is that a sender does not need the receiver's key to encrypt a message, but needs it to decrypt it.
 ## 5.3 and 5.4
 ### 5.3
 - Computing innovations can reflect existing human biases because of biases written into algorithms by the programmer,
